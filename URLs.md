@@ -1,4 +1,3 @@
-# URLs
 * __/api/{VERSION}/__ - base url
 Further all links should be used with BASE URL.
 ## Authentication
